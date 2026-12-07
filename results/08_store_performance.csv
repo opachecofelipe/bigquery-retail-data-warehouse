@@ -1,0 +1,5 @@
+store_name,store_city,store_country,channel_name,total_revenue,total_orders,average_order_value,total_units_sold
+Online Store,Online,Ireland,ONLINE,592171.99,408,1451.4,2052
+Galway Shopping Plaza,Galway,Ireland,IN_STORE,310283.82,209,1484.61,1092
+Cork Retail Park,Cork,Ireland,IN_STORE,285426.05,196,1456.26,968
+Dublin City Centre,Dublin,Ireland,IN_STORE,282689.55,192,1472.34,994

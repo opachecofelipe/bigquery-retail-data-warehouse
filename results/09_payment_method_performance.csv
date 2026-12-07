@@ -1,0 +1,6 @@
+payment_method,total_revenue,total_orders,average_order_value,revenue_share_percentage
+GOOGLE_PAY,312355.65,207,1508.96,21.24
+CARD,296918.54,209,1420.66,20.19
+CASH,290808.21,192,1514.63,19.78
+GIFT_CARD,289236.86,204,1417.83,19.67
+APPLE_PAY,281252.15,193,1457.27,19.13

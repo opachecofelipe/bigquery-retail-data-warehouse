@@ -1,0 +1,3 @@
+channel_name,total_revenue,total_orders,average_order_value,average_items_per_order,revenue_share_percentage
+IN_STORE,878399.42,597,1471.36,5.12,59.73
+ONLINE,592171.99,408,1451.4,5.03,40.27
